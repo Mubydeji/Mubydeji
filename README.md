@@ -72,7 +72,7 @@ Portfolio: [mubydeji.github.io](https://mubydeji.github.io). Open to remote and 
 ## Work
 
 **Natview Foundation for Technology Innovation, Data Analyst**
-- Supervise field data collection for Longitudinal Study 2.0 (Gates Foundation): 130+ facilities across 5 LGAs in Kaduna State
+- Supervise field data collection for Longitudinal Study 2.0 (Gates Foundation): 130+ facilities across 6 LGAs in Kaduna State
 - Build and run the ODK Central to cloud database pipeline for the study data
 - Write longitudinal facility monitoring reports for leadership
 
