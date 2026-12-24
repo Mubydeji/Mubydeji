@@ -25,7 +25,7 @@ I am open to remote and hybrid work.
 | Spotting pneumonia on chest X-rays | Compares two image models on 5,856 X-rays. | PyTorch, FastAPI | [App](https://pneumonia-classifier-app.onrender.com), [Code](https://github.com/Mubydeji/pneumonia-classifier) |
 | Checking AI answers on clinic notes | Checks 11 details an AI model pulls from 20 sample notes. The earlier model scored 97.7%. | Python, Gemini | [App](https://llm-output-validator.streamlit.app), [Code](https://github.com/Mubydeji/llm-output-validator) |
 | Sorting news articles by topic | Compares four methods. The simplest one did best (98.8%). | scikit-learn, PyTorch | [Code](https://github.com/Mubydeji/bbc-news-classifier) |
-| Finding people at risk of diabetes | Flags people for follow-up. A lower cut-off missed 6 of 54 cases instead of 27. | scikit-learn | [App](https://diabetesriskapp.streamlit.app), [Code](https://github.com/Mubydeji/diabetes-risk-prediction) |
+| Finding people at risk of diabetes | Flags people for follow-up. A lower cut-off missed 6 of 54 cases instead of 27. | scikit-learn | [Code](https://github.com/Mubydeji/diabetes-risk-prediction) |
 | Chatbot that answers from real pages | Answers questions about Click-On Kaduna and NFTI and shows its sources. | ChromaDB, Gemini | [App](https://nftifybot.streamlit.app), [Code](https://github.com/Mubydeji/nftify-rag) |
 | Checking heart disease risk | Estimates risk from 13 clinic measurements. | scikit-learn | [App](https://dsfp5app.streamlit.app), [Code](https://github.com/Mubydeji/Heart-Disease-UCI-) |
 | Comparing two groups of patients | A practice run of the tests used to compare two groups. | SciPy, Statsmodels | [Code](https://github.com/Mubydeji/healthcare-ab-testing) |
